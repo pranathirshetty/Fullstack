@@ -13,6 +13,7 @@ export default function SignupPage() {
       const user = await createAccount(email, password);
       if (user) {
         alert(`Created! Welcome ${user.email}`);
+         router.push("/dashboard"); 
       } else {
         alert("Signup failed .");
       }

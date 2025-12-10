@@ -15,6 +15,7 @@ export default function LoginPage() {
       const user = await login(email, password);
       if (user) {
         alert(`Logged in!\nWelcome ${user.email}`);
+         router.push("/dashboard"); 
       } else {
         alert("Wrong credentials ");
       }
